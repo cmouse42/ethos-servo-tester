@@ -3,6 +3,12 @@
 A full-screen dashboard that moves servos from one end of their travel to the
 other, at a speed and for a time you choose. It can test up to 16 channels at once.
 
+![Servo Tester dashboard running a test on six channels](images/dashboard-running.png)
+
+*Dashboard images are rendered from the script. Fonts may look slightly different on your radio.*
+
+**Download:** get the `.zip` file from the [latest release](https://github.com/cmouse42/ethos-servo-tester/releases/latest).
+
 **Free to use, change and share.** This script is in the public domain. See
 [Licence](#licence) below.
 
@@ -212,6 +218,8 @@ If a servo buzzes or strains at either end, tap **STOP** and lower Travel.
 | `NO RECEIVER` | The radio isn't getting telemetry from a receiver. |
 | `RECEIVER LOST` | The receiver stopped answering during a test, so the test was stopped. Often a power problem. |
 | `CH2: check its Free mix` | That channel had no output. |
+
+![Dashboard warning that channel 3 has no output](images/dashboard-warning.png)
 
 You can still start a test without a receiver by tapping again, because receivers with no
 telemetry, or with it turned off, also show `NO RECEIVER`.
