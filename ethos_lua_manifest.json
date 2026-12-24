@@ -1,0 +1,18 @@
+{
+  "manifestVersion": 1,
+  "name": "Servo Tester",
+  "key": "ethos.servo-tester",
+  "version": "1.1.0",
+  "introduction": "Full-screen dashboard that sweeps servos on up to 16 channels between their extremes, with adjustable sweep time, run time and travel. Free, public domain software.",
+  "releaseNotes": {
+    "format": "markdown",
+    "content": "## v1.1.0\n\n- First public release\n"
+  },
+  "folder": "Servo-tester",
+  "files": [
+    "Servo-tester/main.lua",
+    "Servo-tester/README.md",
+    "Servo-tester/LICENSE.txt",
+    "Servo-tester/ServoTest.bmp"
+  ]
+}
